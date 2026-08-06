@@ -1,0 +1,6 @@
+{
+  "name": "MediCare Reminder",
+  "description": "A comprehensive healthcare medicine management, daily dosage scheduling, and smart reminder application.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
